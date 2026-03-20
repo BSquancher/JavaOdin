@@ -10,6 +10,7 @@
 
         let result = 0;
         let emptyString = "";
+        let lastLetter = "";
 
 
         function add7 (number){
@@ -31,6 +32,8 @@
         let string1 = "abcd";
         let string2 = "ABCD";
         let string3 = "aBcD";
+        let string4 = "Cdeyfghx";
+
 
         function capitalize(string, emptyString){
         const capitalizedString = string.toUpperCase(string);
@@ -53,6 +56,28 @@
         console.log(string1);
         console.log(string2);
         console.log(string3);
+
+        function lastLetter(string){
+          //We need to check the string length
+          //then we will select the last charset
+          let length = string.length;
+          let lastLetter = "";
+
+          lastLetter = string.CharAt(length);
+          reurn lastLetter;
+
+        }
+
+        lastLetter = lastLetter(string1);
+        console.log(lastLetter);
+        lastLetter = lastLetter(string2);
+        console.log(lastLetter);
+        lastLetter = lastLetter(string3);
+        console.log(lastLetter);
+        lastLetter = lastLetter(string4);
+        console.log(lastLetter);
+
+
 
     </script>
 </body>
