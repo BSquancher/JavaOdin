@@ -10,7 +10,7 @@
 
         let result = 0;
         let emptyString = "";
-        let lastLetter = "";
+        let finalLetter = "z";
 
 
         function add7 (number){
@@ -61,21 +61,22 @@
           //We need to check the string length
           //then we will select the last charset
           let length = string.length;
-          let lastLetter = "";
 
-          lastLetter = string.CharAt(length);
-          reurn lastLetter;
+
+          finalLetter = string.charAt(length - 1);
+          return finalLetter;
+          //finalLetter = "";
 
         }
 
-        lastLetter = lastLetter(string1);
-        console.log(lastLetter);
-        lastLetter = lastLetter(string2);
-        console.log(lastLetter);
-        lastLetter = lastLetter(string3);
-        console.log(lastLetter);
-        lastLetter = lastLetter(string4);
-        console.log(lastLetter);
+        finalLetter = lastLetter(string1);
+        console.log(finalLetter);
+        finalLetter = lastLetter(string2);
+        console.log(finalLetter);
+        finalLetter = lastLetter(string3);
+        console.log(finalLetter);
+        finalLetter = lastLetter(string4);
+        console.log(finalLetter);
 
 
 
