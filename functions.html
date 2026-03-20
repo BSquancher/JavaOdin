@@ -9,7 +9,8 @@
     <script>
 
         let result = 0;
-        
+        let emptyString = "";
+
 
         function add7 (number){
             answer = number + 7;
@@ -30,18 +31,25 @@
         let string1 = "abcd";
         let string2 = "ABCD";
         let string3 = "aBcD";
-        function capitalize (string){
-            psuedoString = string;
 
-            capitalized = psuedoString.length()
+        function capitalize(string, emptyString){
+        const capitalizedString = string.toUpperCase(string);
+        emptyString = capitalizedString;
 
-            return capitalized;
+            return emptyString;
+            emptyString = "";
 
         }
 
-        capitalize(string1);
-        capitalize(string2);
-        capitalize(string3);
+        emptyString = capitalize(string1, emptyString);
+
+        string1 = emptyString;
+        emptyString = capitalize(string2, emptyString);
+        string2 = emptyString;
+        emptyString = capitalize(string3, emptyString);
+        string3 = emptyString;
+
+
         console.log(string1);
         console.log(string2);
         console.log(string3);
